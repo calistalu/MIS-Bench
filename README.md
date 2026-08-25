@@ -7,7 +7,7 @@ Multimodal large language models (MLLMs) are increasingly used as evaluators, ye
 ![MIS-Bench overview](assets/overview.png)
 
 ## Data Release and Privacy
-The full MIS-Bench dataset is available on [Google Drive](https://drive.google.com/drive/folders/1q_NivGEYyM6-YWhI5Jfcf0xDwKRW7h1x).
+The full MIS-Bench dataset is available [here](https://drive.google.com/drive/folders/1q_NivGEYyM6-YWhI5Jfcf0xDwKRW7h1x).
 
 In accordance with ethical requirements and participant privacy protection, we do not release the original raw video recordings. Instead, the original recordings are converted into de-identified feature representations across face, audio, and text modalities. This strategy preserves behaviorally meaningful signals for multimodal FIS assessment while removing directly identifiable facial and vocal information.
 
